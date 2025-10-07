@@ -1,0 +1,74 @@
+[
+  {
+    "playlistId": "a9cf443a-abc1-40cc-b359-c6b8c87aa17d",
+    "playlistName": "Hello",
+    "tracks": [],
+    "setScore": 0,
+    "createdAt": "2025-10-03T21:06:06.237Z",
+    "updatedAt": "2025-10-05T22:55:25.936Z"
+  },
+  {
+    "playlistId": "f9d4067a-244b-4933-adf3-a59071e8caa2",
+    "playlistName": "max",
+    "tracks": [],
+    "setScore": 0,
+    "createdAt": "2025-10-03T21:07:07.621Z",
+    "updatedAt": "2025-10-05T22:05:51.371Z"
+  },
+  {
+    "playlistId": "068397f0-0729-454c-9e89-3b5686172f03",
+    "playlistName": "Frat party",
+    "tracks": [],
+    "setScore": 0,
+    "createdAt": "2025-10-03T21:15:50.140Z",
+    "updatedAt": "2025-10-05T22:50:15.170Z"
+  },
+  {
+    "playlistId": "32a3cbf5-7482-431f-afac-80cc04b34236",
+    "playlistName": "newp",
+    "tracks": [],
+    "setScore": 0,
+    "createdAt": "2025-10-04T00:46:06.710Z",
+    "updatedAt": "2025-10-05T22:55:28.770Z"
+  },
+  {
+    "playlistId": "1c28cf92-9d87-4f35-a84f-0ebf31462530",
+    "playlistName": "saves",
+    "tracks": [],
+    "setScore": 0,
+    "createdAt": "2025-10-05T19:24:59.307Z",
+    "updatedAt": "2025-10-05T22:55:36.373Z"
+  },
+  {
+    "playlistId": "2b5a0253-0ab3-423a-99c2-6636118a04d9",
+    "playlistName": "new",
+    "tracks": [],
+    "setScore": 0,
+    "createdAt": "2025-10-05T19:55:28.092Z",
+    "updatedAt": "2025-10-05T22:55:30.059Z"
+  },
+  {
+    "playlistId": "d19e0d51-a430-4d5d-8fd5-f56a736afa92",
+    "playlistName": "save",
+    "tracks": [],
+    "setScore": 0,
+    "createdAt": "2025-10-05T20:10:46.480Z",
+    "updatedAt": "2025-10-05T22:55:31.046Z"
+  },
+  {
+    "playlistId": "fec4db5b-42e5-4ce4-abdc-ff412cae01f9",
+    "playlistName": "name",
+    "tracks": [],
+    "setScore": 0,
+    "createdAt": "2025-10-05T21:16:16.102Z",
+    "updatedAt": "2025-10-05T22:55:31.897Z"
+  },
+  {
+    "playlistId": "bef917ec-c398-4a53-b6d0-61b736950ff7",
+    "playlistName": "justin",
+    "tracks": [],
+    "setScore": 0,
+    "createdAt": "2025-10-05T22:54:57.250Z",
+    "updatedAt": "2025-10-05T22:55:33.279Z"
+  }
+]
